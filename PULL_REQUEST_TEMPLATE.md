@@ -1,4 +1,4 @@
-### Pull request for: [Story_ID](https://app.shortcut.com/pixelcabinkbc/story/STORY_ID)
+### Pull request for: [Story_ID](https://app.shortcut.com/project/story/STORY_ID)
 
 ### QA Notes
 
